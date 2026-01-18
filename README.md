@@ -1,1 +1,1 @@
-# Terraform-Tutorial by Sangamesh080 Sir
+# Terraform-Tutorial by Sangamesh Sir
